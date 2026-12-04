@@ -1,7 +1,7 @@
 {
   "name": "lambda-runtime-sdk",
   "private": true,
-  "description": "The @aws-sdk packages public.ecr.aws/lambda/nodejs@sha256:879b70a1754dbfab8eeb731db84614c7f97fc47fac6e4dcbe2be3dfd930e9546 ships, at its versions",
+  "description": "The @aws-sdk packages the managed nodejs26.x runtime 26.13.1-6b05a38a ships, at its versions",
   "dependencies": {
     "@aws-sdk/abort-controller": "3.374.0",
     "@aws-sdk/body-checksum-node": "3.972.27",
@@ -163,8 +163,6 @@
     "@aws-sdk/client-entityresolution": "3.1105.0",
     "@aws-sdk/client-eventbridge": "3.1105.0",
     "@aws-sdk/client-evs": "3.1105.0",
-    "@aws-sdk/client-finspace": "3.1105.0",
-    "@aws-sdk/client-finspace-data": "3.1105.0",
     "@aws-sdk/client-firehose": "3.1105.0",
     "@aws-sdk/client-fis": "3.1105.0",
     "@aws-sdk/client-fms": "3.1105.0",
@@ -413,7 +411,6 @@
     "@aws-sdk/client-timestream-influxdb": "3.1105.0",
     "@aws-sdk/client-timestream-query": "3.1105.0",
     "@aws-sdk/client-timestream-write": "3.1105.0",
-    "@aws-sdk/client-tnb": "3.1105.0",
     "@aws-sdk/client-transcribe": "3.1105.0",
     "@aws-sdk/client-transcribe-streaming": "3.1105.0",
     "@aws-sdk/client-transfer": "3.1105.0",
@@ -555,6 +552,6 @@
     "@aws-sdk/util-utf8-node": "3.259.0",
     "@aws-sdk/util-waiter": "3.374.0",
     "@aws-sdk/xhr-http-handler": "3.1105.0",
-    "@aws-sdk/xml-builder": "3.972.37"
+    "@aws-sdk/xml-builder": "3.972.43"
   }
 }

@@ -123,7 +123,7 @@ jobs:
 
       - name: Configure AWS credentials (integration test)
         if: github.event_name == 'push'
-        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           role-to-assume: ${{ secrets.AWS_INTEGRATION_ROLE_ARN }}
           aws-region: ${{ secrets.AWS_REGION }}
@@ -131,7 +131,7 @@ jobs:
       - name: Log in to Amazon ECR (integration test)
         if: github.event_name == 'push'
         id: login-ecr-integ
-        uses: aws-actions/amazon-ecr-login@7290e214a610b32bc0eef81748948b6d466a8783 # v2.2.0
+        uses: aws-actions/amazon-ecr-login@4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47 # v2.2.1
 
       - name: Build and push the hello-world test image
         if: github.event_name == 'push'
@@ -155,7 +155,7 @@ jobs:
 
       - name: Deploy the test Lambda function
         if: github.event_name == 'push'
-        uses: aws-actions/aws-lambda-deploy@d496277188b89f0be02d7a2216fc912c0427702a # v1.1.2
+        uses: aws-actions/aws-lambda-deploy@7e433b7373c0aa43cf2ca1bd32b3f670e60c5759 # v1.2.0
         with:
           function-name: ${{ env.FUNCTION_NAME }}
           package-type: Image
@@ -192,7 +192,7 @@ jobs:
 
       - name: Configure AWS credentials (source push)
         if: github.event_name == 'push'
-        uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+        uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
           aws-region: ${{ secrets.AWS_REGION }}
@@ -200,7 +200,7 @@ jobs:
       - name: Log in to Amazon ECR
         if: github.event_name == 'push'
         id: login-ecr
-        uses: aws-actions/amazon-ecr-login@7290e214a610b32bc0eef81748948b6d466a8783 # v2.2.0
+        uses: aws-actions/amazon-ecr-login@4e2d8e39d7a39068ab482ed3757ebcfbe06f5e47 # v2.2.1
 
       - name: Push the image
         if: github.event_name == 'push'
